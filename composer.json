@@ -1,0 +1,11 @@
+{
+    "name": "plandalf/plandalf",
+    "description": "Add Buy buttons, inline Checkouts and Deadline timers to selected Elgg pages.",
+    "type": "elgg-plugin",
+    "license": "GPL-2.0-only",
+    "authors": [{"name": "Plandalf"}],
+    "keywords": ["elgg", "plugin", "checkout"],
+    "require": {"php": ">=8.3"},
+    "conflict": {"elgg/elgg": "<7.2.0 || >=8.0"},
+    "autoload": {"psr-4": {"Plandalf\\Elgg\\": "classes/Plandalf/Elgg/"}}
+}
